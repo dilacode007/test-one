@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Brand Pilot Agency - Social Media Growth Website
 
-## Getting Started
+A premium, modern, responsive single-page landing website for **Brand Pilot Agency**, a professional social media boosting and marketing services agency.
 
-First, run the development server:
+Built using the latest web standards:
+- **Next.js 15+** (App Router)
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS v4** (Modern utility classes & theme controls in CSS)
+- **Framer Motion** (Smooth entry, hover, and popup animations)
+- **Lucide React** (High-quality modern UI icon set)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Features
+
+1. **Brand Loading Screen**: Elegant neon spinner and branding load transition.
+2. **Sticky Glassmorphism Navbar**: Blurred backdrop header with responsive mobile sliding menu.
+3. **Hero Section**: Catchy headlines with accent text, WhatsApp & Packages redirection, and Instagram package mockup.
+4. **Dynamic Packages Grid**: Automatically displays pricing tables from `public/packages/` with fullscreen Lightbox zoom.
+5. **Dynamic Portfolio Gallery**: Displays recent client before/after growth campaign screenshots from `public/recent-works/` with hover effects.
+6. **Dynamic Review Board**: Displays WhatsApp chat review proofs from `public/customer-reviews/` with image modals.
+7. **Contact Panel**: Custom cards pointing to direct WhatsApp chat (`wa.me`) and Email dispatch.
+8. **Back to Top Button**: Floating arrow scroll-to-top component that fades in and out.
+9. **SEO Optimized**: Fully responsive layouts, HTML5 semantic structure, clean page titles, descriptions, metadata, and keywords tags.
+
+---
+
+## Directory Structure
+
+```text
+public/
+  logo/
+    logo.jpg              <-- Brand Pilot agency logo
+  packages/
+    *.jpg                 <-- Pricing table package images
+  customer-reviews/
+    *.jpg                 <-- WhatsApp chat review screenshots
+  recent-works/
+    *.jpg                 <-- Before & After case study proofs
+src/
+  app/
+    globals.css           <-- Styling, Tailwind v4 theme options
+    layout.tsx            <-- Layout config, fonts, SEO metadata
+    page.tsx              <-- Landing page Server Component
+  components/
+    Navbar.tsx            <-- Header & responsive mobile menu
+    Hero.tsx              <-- Tagline and main entrance
+    About.tsx             <-- Info about Brand Pilot
+    Services.tsx          <-- Grid of services (FB, IG, YT, TikTok)
+    Packages.tsx          <-- List of pricing tables with modal zoom
+    RecentWorks.tsx       <-- Gallery of campaigns proofs
+    CustomerReviews.tsx   <-- testimonial screenshot cards
+    WhyChooseUs.tsx       <-- Glowing benefits index
+    Contact.tsx           <-- Direct WhatsApp & Email redirects
+    Footer.tsx            <-- Copyright, navigation, and info links
+    BackToTop.tsx         <-- Floating scroll top button
+    LoadingScreen.tsx     <-- Intro spinner loader
+    ImageLightbox.tsx     <-- Fullscreen picture slider modal
+  lib/
+    utils.ts              <-- File-system dynamic loader
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Local Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Prerequisite
+Make sure you have **Node.js** (v18.0.0 or higher) installed on your system.
 
-## Learn More
+### Running Dev Server
+1. Clone/extract this directory.
+2. Open terminal inside the project root folder.
+3. Install package dependencies:
+   ```bash
+   npm install
+   ```
+4. Run the local development server:
+   ```bash
+   npm run dev
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser to view the website.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Vercel Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Deploying this website to **Vercel** is extremely simple:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Create a repository on [GitHub](https://github.com/) and push your code files.
+2. Sign in to [Vercel](https://vercel.com/) using your GitHub account.
+3. Click **"Add New"** -> **"Project"** -> **"Import"** next to your Brand Pilot repository.
+4. Keep the default settings and click **"Deploy"**.
+5. Once complete, you will receive a free deployment domain (e.g., `brand-pilot-agency.vercel.app`) to access your website live.
